@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ԱԲ ուսուցիչ լոգո">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#2F5233"/>
+  <path d="M14 44 V20 C14 17 16 15 19 15 H30 V44" fill="none" stroke="#FAF6ED" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M50 44 V20 C50 17 48 15 45 15 H34 V44" fill="none" stroke="#FAF6ED" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 44 H50" stroke="#FAF6ED" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M32 15 V44" stroke="#FAF6ED" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+  <path d="M44 12 l2.4 5.1 5.1 2.4-5.1 2.4L44 27l-2.4-5.1L36.5 19.5l5.1-2.4z" fill="#D9A441"/>
+</svg>

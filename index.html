@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ԱԲ ուսուցիչ · ԱԲ գործիքների պորտալ ուսուցիչների համար</title>
+<meta name="description" content="ԱԲ ուսուցիչ — հայալեզու պորտալ, որտեղ ուսուցիչները գտնում են իրենց խնդրին հարմար ԱԲ գործիքը՝ քայլ առ քայլ ուղեցույցներով։">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Armenian:wght@500;600;700;800&family=Noto+Sans+Armenian:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <div class="brand"><img class="mark" src="images/logo.svg" alt="ԱԲ ուսուցիչ լոգո"> ԱԲ ուսուցիչ</div>
+    <nav class="cats" id="catNav"></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Ուսուցիչների ուղեկցորդ ԱԲ գործիքներում</span>
+        <h1>Ամեն ուսումնական խնդրի համար՝ <span class="chalk">ճիշտ ԱԲ գործիքը</span></h1>
+        <p class="lead">Այս պորտալը հավաքում է ուսուցիչների համար օգտակար ԱԲ (արհեստական բանականության) գործիքները՝ խմբավորված ըստ ուսուցման փուլերի, որպեսզի Դուք արագ գտնեք Ձեզ անհրաժեշտը, հասկանաք ինչպես կիրառել այն դասարանում և իմանաք՝ որքանով է այն անվտանգ աշակերտների տվյալների համար։ Յուրաքանչյուր գործիք ունի նաև քայլ առ քայլ օգտագործման ուղեցույց։</p>
+        <div class="hero-stats">
+          <div><b id="statTools">0</b><span>ԱԲ գործիք</span></div>
+          <div><b id="statGroups">9</b><span>ուսուցման ուղղություն</span></div>
+          <div><b id="statFree">0</b><span>անվճար/freemium տարբերակ</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Ինչպես օգտվել կայքից</h3>
+        <ol>
+          <li><b>Փնտրեք</b> — մուտքագրեք գործիքի անունը կամ Ձեր խնդիրը որոնման դաշտում։</li>
+          <li><b>Ֆիլտրեք</b> — ընտրեք գին և հայերենով աշխատելու հնարավորություն։</li>
+          <li><b>Բացեք ուղեցույցը</b> — յուրաքանչյուր քարտում սեղմեք «Քայլ առ քայլ ուղեցույց»՝ մանրամասն հրահանգներ տեսնելու համար։</li>
+          <li><b>Պահպանեք</b> — ⭐ սեղմեք՝ գործիքն Ձեր ընտրյալների ցանկում պահելու համար։</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="searchInput" type="text" placeholder="Փնտրեք գործիք կամ խնդիր (օր.՝ «թեստ», «պրեզենտացիա», «Diffit»)…">
+    </div>
+    <select id="priceFilter">
+      <option value="all">Բոլոր գներով</option>
+      <option value="free">Անվճար</option>
+      <option value="freemium">Freemium</option>
+      <option value="paid">Վճարովի</option>
+    </select>
+    <select id="langFilter">
+      <option value="all">Բոլոր լեզուներով</option>
+      <option value="hy">Աշխատում է հայերենով</option>
+      <option value="en">Միայն անգլերեն ինտերֆեյս</option>
+    </select>
+    <button class="fav-toggle" id="favToggle" type="button">⭐ Իմ ընտրյալները (<span id="favCount">0</span>)</button>
+    <div class="result-count" id="resultCount"></div>
+  </div>
+
+  <div class="cat-grid" id="catGrid"></div>
+
+  <div id="categoriesContainer"></div>
+
+  <div class="empty-state" id="emptyState" style="display:none;">
+    <h3>Ոչինչ չի գտնվել</h3>
+    <p>Փորձեք այլ բառ կամ մաքրեք ֆիլտրերը։</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© ԱԲ ուսուցիչ — ուսուցիչների համար կազմված ուղեցույց։ Գները, հնարավորությունները և ինտերֆեյսի քայլերը կարող են փոփոխվել ժամանակի ընթացքում. միշտ ստուգեք գործիքի պաշտոնական կայքում։</div>
+    <div>Կազմված է հայալեզու կրթական համայնքի համար 🇦🇲</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
